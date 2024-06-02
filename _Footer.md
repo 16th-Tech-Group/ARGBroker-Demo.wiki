@@ -1,1 +1,1 @@
-![](https://github.com/16th-Tech-Group/ARGBroker-Demo/blob/main/Logo.png)
+![](https://github.com/16th-Tech-Group/ARGBroker-Demo/blob/main/Portada2.png)
