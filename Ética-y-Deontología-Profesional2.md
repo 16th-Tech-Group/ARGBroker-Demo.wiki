@@ -1,3 +1,4 @@
+# Basándose en los requerimientos funcionales del proyecto y aplicando la legislación revisada en la cursada. Resolver:
 ## Describir cómo el grupo se conforma como instrumento legal (Empresa, Socios, CEO, Empleados) y si tendrán un contrato con qué cláusulas. 
 
 No hemos constituido como un agrupamiento de monotributistas y hemos acordado un contrato con la duración de la obra a realizar. En el contrato hemos establecido las partes intervinientes, los plazos de obra y las condiciones de uso del trabajo realizado.
