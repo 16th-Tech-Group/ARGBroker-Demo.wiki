@@ -21,12 +21,15 @@ Para ser parte del Registro Nacional de Software hay que inscribirse en el mismo
 En el caso de que Valentina Guglielmetti no realice los trámites de matriculación, se debería llamar al Consejo Profesional de Ciencias Informáticas de la provincia de Córdoba para que se encargue del tema, y según la Ley 7642, será penada por multas que oscilarán entre diez y quinientas veces el valor del derecho de inscripción a la matricula.
 
 ## Si el código es replicado, describir como la Ley de Propiedad Intelectual puede salvaguardar a ARGBroker. 
+  Si el código desarrollado por ARGBroke es original y tiene suficiente nivel de creatividad, puede estar protegido por derechos de autor. Esto significa que cualquier replicación no autorizada del código podría infringir los derechos de autor de ARGBroker, permitiendo que la empresa tome medidas legales para detener la reproducción no autorizada y reclamar daños y perjuicios.
+Patentes de software.
 
 ## Si un integrante del grupo divulga los datos de la base de datos interna, describir como legalmente deberían actuar los demás.
 
 Suponiendo que Luciano Cañas divulgue los datos de la base de datos interna, los demás integrantes del grupo deberían actuar rápidamente apartándolo del cargo y bloqueando todos los accesos internos y externos para asegurar la base de datos y de esta manera detener la divulgación. Estas acciones estarían amparadas por la Ley 25326 que señala que los responsables deben garantizar la seguridad y confidencialidad de los datos, evitando la pérdida o tratamiento no autorizado de los mismos.
 
 ## Si otro integrante del grupo reutiliza el código para fines personales, describir como legalmente deberían accionar los demás según la Legislación de la Provincia de Córdoba y el Código Penal Argentino.
+Los miembros del grupo tienen derecho a proteger su propiedad intelectual y pueden tomar acciones legales tanto a nivel provincial como nacional para detener el uso no autorizado del código y buscar una compensación por los daños ocasionados. La clave es actuar de manera organizada, recolectar evidencias y buscar asesoramiento legal adecuado para garantizar que sus derechos sean defendidos adecuadamente.
 
 
 
