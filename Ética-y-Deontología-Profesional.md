@@ -28,14 +28,14 @@ Suponiendo que Luciano Cañas divulgue los datos de la base de datos interna, lo
 
 ## Si otro integrante del grupo reutiliza el código para fines personales, describir como legalmente deberían accionar los demás según la Legislación de la Provincia de Córdoba y el Código Penal Argentino.
 
-(VER)
-En Argentina, la Ley de Protección de Datos Personales (25.326) prohíbe transferir datos personales a países sin un nivel adecuado
-de protección, salvo con el consentimiento del titular o mediante cláusulas contractuales y sistemas de autorregulación adecuados.
-La Agencia de Acceso a la Información Pública (AAIP) aprobó cláusulas contractuales modelo y una guía de implementación para transferencias internacionales de datos. Estas cláusulas crean un marco independiente de protección de datos. Además, Argentina ha ratificado el Convenio 108+, un instrumento multilateral para proteger la privacidad en el tratamiento de datos.
+
 
 ## Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, describir qué instrumento legal respalda a ARGBroker.
 
- 
+La reutilización no autorizada de código para fines personales puede infringir los derechos de propiedad intelectual.
+En Argentina, el Código Penal aborda la violación de derechos de autor, pero no menciona específicamente la reutilización de código personal.
+En entornos de trabajo en grupo, es crucial establecer acuerdos claros sobre la propiedad y el uso del código para evitar conflictos, como mediante acuerdos de confidencialidad o contratos.
+Es fundamental respetar los derechos de autor y la propiedad intelectual en el desarrollo de software, asegurando que la reutilización de código sea ética y legal. 
 
 ## Si la base de datos es adulterada de manera externa, a nivel nacional, describir qué instrumento legal respalda a ARGBroker.
 
@@ -43,12 +43,9 @@ Si un tercero fuera del grupo de trabajo eliminara o modificara, sin autorizaci�
 
 ## Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, describir qué instrumento legal respalda a ARG Broker.
 
-(Ver sino aplica el CONVENIO SOBRE LA CIBER DELINCUENCIA)
-
-La reutilización no autorizada de código para fines personales puede infringir los derechos de propiedad intelectual.
-En Argentina, el Código Penal aborda la violación de derechos de autor, pero no menciona específicamente la reutilización de código personal.
-En entornos de trabajo en grupo, es crucial establecer acuerdos claros sobre la propiedad y el uso del código para evitar conflictos, como mediante acuerdos de confidencialidad o contratos.
-Es fundamental respetar los derechos de autor y la propiedad intelectual en el desarrollo de software, asegurando que la reutilización de código sea ética y legal.
+En Argentina, la Ley de Protección de Datos Personales (25.326) prohíbe transferir datos personales a países sin un nivel adecuado
+de protección, salvo con el consentimiento del titular o mediante cláusulas contractuales y sistemas de autorregulación adecuados.
+La Agencia de Acceso a la Información Pública (AAIP) aprobó cláusulas contractuales modelo y una guía de implementación para transferencias internacionales de datos. Estas cláusulas crean un marco independiente de protección de datos. Además, Argentina ha ratificado el Convenio 108+, un instrumento multilateral para proteger la privacidad en el tratamiento de datos.
 
 ## Cuando los programadores de ARGBroker incurren en una negligencia, a que instrumento legal se acude y quien.
 
