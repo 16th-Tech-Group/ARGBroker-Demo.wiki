@@ -1,3 +1,5 @@
+![](https://github.com/16th-Tech-Group/ARGBroker-Demo/blob/main/Diagrama%20de%20Clases1.png)
+
 # Propósito:
 
 El propósito u objetivo de la aplicación es generar un simulador en el cual una persona que se da de alta, denominado como inversor, pueda acceder de manera segura a la compra y venta, en tiempo real y a precios de mercado, de valores que cotizan en el Mercado de Valores de Buenos Aires (MERVAL) y, como así también, simule la custodia de estos valores en una billetera virtual.
