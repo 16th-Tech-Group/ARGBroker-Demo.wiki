@@ -1,12 +1,10 @@
 ![](https://github.com/16th-Tech-Group/ARGBroker-Demo/blob/main/Diagrama%20de%20Clases1.png)
-# Título: 
-
-"Diagrama de Clases de ARGBroker 16th Tech Group"
+# Título: "Diagrama de Clases de ARGBroker 16th Tech Group"
 
 # Nomenclatura:
 
-Nombres de Clases: PascalCase
-Atributos y Métodos: SnakeCase
+## Nombres de Clases: PascalCase
+## Atributos y Métodos: SnakeCase
 
 # Contexto:
 Esta aplicación, en una primera etapa, está destinada a usuarios individuales, empresas e instituciones que deseen crear una cuenta y simular operaciones de compra y venta de acciones de empresas argentinas, que cotizan en la Bolsa de Valores de Buenos Aires, en moneda de curso legal argentina (ARS).
