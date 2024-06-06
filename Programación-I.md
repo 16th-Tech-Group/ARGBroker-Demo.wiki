@@ -1,17 +1,27 @@
 ![](https://github.com/16th-Tech-Group/ARGBroker-Demo/blob/main/Diagrama%20de%20Clases1.png)
+# Título: 
 
-# Propósito:
+"Diagrama de Clases de ARGBroker 16th Tech Group"
 
-El propósito u objetivo de la aplicación es generar un simulador en el cual una persona que se da de alta, denominado como inversor, pueda acceder de manera segura a la compra y venta, en tiempo real y a precios de mercado, de valores que cotizan en el Mercado de Valores de Buenos Aires (MERVAL) y, como así también, simule la custodia de estos valores en una billetera virtual.
+# Nomenclatura:
 
+Nombres de Clases: PascalCase
+Atributos y Métodos: SnakeCase
 
 # Contexto:
 Esta aplicación, en una primera etapa, está destinada a usuarios individuales, empresas e instituciones que deseen crear una cuenta y simular operaciones de compra y venta de acciones de empresas argentinas, que cotizan en la Bolsa de Valores de Buenos Aires, en moneda de curso legal argentina (ARS).
 
+# Objetivo:
+
+El objetivo de la aplicación es generar un simulador en el cual una persona que se da de alta, denominado como inversor, pueda acceder de manera segura a la compra y venta, en tiempo real y a precios de mercado, de valores que cotizan en el Mercado de Valores de Buenos Aires (MERVAL) y, como así también, simule la custodia de estos valores en una billetera virtual.
+
+# El alcance: 
+La aplicación va a estar en español y utilizará pesos argentinos
+
 # Clases:
 Las clases que elegimos para confeccionar el diagrama son:
 ## Inversor: 
-Contiene los datos de la persona que se registra en el bróker, luego se crea una billetera para poder operar. También contiene un perfil de inversor, los datos de su domicilio, si es una persona expuesta políticamente, una dirección de correo electrónico y una contraseña para poder ingresar.
+Contiene los datos de la persona que se registra en el broker, luego se crea una billetera para poder operar. También contiene un perfil de inversor, los datos de su domicilio, si es una persona expuesta políticamente, una dirección de correo electrónico y una contraseña para poder ingresar.
 Son atributos de la clave inversor:
 ### id_persona_cuit: int ()
 ### id_billetera: int()
