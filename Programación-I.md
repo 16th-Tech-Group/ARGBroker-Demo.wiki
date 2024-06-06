@@ -1,5 +1,5 @@
 ![](https://github.com/16th-Tech-Group/ARGBroker-Demo/blob/main/Diagrama%20de%20Clases1.png)
-# Título: "Diagrama de Clases de ARGBroker 16th Tech Group"
+# Título: Diagrama de Clases de ARGBroker 16th Tech Group
 
 # Nomenclatura:
 
