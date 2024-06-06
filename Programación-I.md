@@ -15,7 +15,7 @@ Esta aplicación, en una primera etapa, está destinada a usuarios individuales,
 
 El objetivo de la aplicación es generar un simulador en el cual una persona que se da de alta, denominado como inversor, pueda acceder de manera segura a la compra y venta, en tiempo real y a precios de mercado, de valores que cotizan en el Mercado de Valores de Buenos Aires (MERVAL) y, como así también, simule la custodia de estos valores en una billetera virtual.
 
-# El alcance: 
+# Alcance: 
 La aplicación va a estar en español y utilizará pesos argentinos
 
 # Clases:
