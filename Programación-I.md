@@ -1,4 +1,4 @@
-https://github.com/16th-Tech-Group/ARGBroker-Demo/blob/main/ARGBroker%2016th%20TechGroup%20Diagrama%20de%20Clases.png
+![](https://github.com/16th-Tech-Group/ARGBroker-Demo/blob/main/ARGBroker%2016th%20TechGroup%20Diagrama%20de%20Clases.png)
 # Título: Diagrama de Clases de ARGBroker 16th Tech Group
 
 # Nomenclatura:
