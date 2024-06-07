@@ -1,4 +1,4 @@
-
+![](https://github.com/16th-Tech-Group/ARGBroker-Demo/blob/main/Logo.png)
 Proyecto sobre ARGBroker Demo, el propósito del trabajo integrador es el de generar, por medio de las herramientas aprendidas en las materias que conforman el modulo programador, una organización que desarrolle una aplicación demo de compra y venta de acciones que cotizan en la Mercado de Valores de Buenos Aires (MERVAL). Esta aplicación nace en un contexto en el que es cada vez mayor el uso de aplicaciones de este estilo. Su uso se ha generalizado conforme la inestabilidad propia de Argentina hace que la moneda de curso legal pierda poder adquisitivo constantemente, es una herramienta de inversión y de resguardo de valor. Esta aplicación considerara:
 
 Que existen inversores con diferentes perfiles (conservador, medio y arriesgado);
