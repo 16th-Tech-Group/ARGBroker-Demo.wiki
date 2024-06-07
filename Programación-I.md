@@ -21,8 +21,8 @@ Las clases que elegimos para confeccionar el diagrama son:
 ## Inversor: 
 Contiene los datos de la persona que se registra en el broker, luego se crea una billetera para poder operar. También contiene un perfil de inversor, los datos de su domicilio, si es una persona expuesta políticamente, una dirección de correo electrónico y una contraseña para poder ingresar.
 Son atributos de la clave inversor:
-### id_persona_cuit: int ()
-### id_billetera: int()
+#### id_persona_cuit: int ()
+#### id_billetera: int()
 ### nombre: str()
 ### id_localidad: int() 
 ### ex_politica: bool()
