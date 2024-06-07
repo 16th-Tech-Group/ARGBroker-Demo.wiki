@@ -3,8 +3,8 @@
 
 # Nomenclatura:
 
-## Nombres de Clases: PascalCase
-## Atributos y Métodos: SnakeCase
+#### Nombres de Clases: PascalCase
+#### Atributos y Métodos: SnakeCase
 
 # Contexto:
 Esta aplicación, en una primera etapa, está destinada a usuarios individuales, empresas e instituciones que deseen crear una cuenta y simular operaciones de compra y venta de acciones de empresas argentinas, que cotizan en la Bolsa de Valores de Buenos Aires, en moneda de curso legal argentina (ARS).
