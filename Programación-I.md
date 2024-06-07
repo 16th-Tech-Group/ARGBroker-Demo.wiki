@@ -20,6 +20,7 @@ La aplicación va a estar en español y utilizará pesos argentinos
 Las clases que elegimos para confeccionar el diagrama son:
 ## Inversor: 
 Contiene los datos de la persona que se registra en el broker, luego se crea una billetera para poder operar. También contiene un perfil de inversor, los datos de su domicilio, si es una persona expuesta políticamente, una dirección de correo electrónico y una contraseña para poder ingresar.
+### Atributos
 Son atributos de la clave inversor:
 #### id_persona_cuit: int ()
 #### id_billetera: int()
@@ -33,35 +34,40 @@ Son atributos de la clave inversor:
 #### contraseña: str()
 ## Localidad: 
 Es el registro de datos de localidad del inversor. Es una lista de localidades de Argentina; está asociada a una provincia, ya que cada localidad pertenece solamente a una provincia.
+### Atributos
 Son atributos de la clave Localidad:
 ### id_localidad: int() 
 ### id_provincia: int()
 ### nombre_localidad: str()
 ## Provincia: 
 Son los datos de las provincias del país. Los datos de la misma van a derivar de la localidad que se elija ya que cada provincia posee muchas localidades.
+### Atributos
 Son atributos de provincia:
 #### nombre_provincia: str() 
 #### id_provincia: int()
 ## Perfil Inversor: 
 Se le asigna un perfil de riesgo a cada inversor cuando crea la cuenta según el perfil financiero del usuario. Se construye por medio de respuestas a una encuesta. Cada tipo de inversor puede tener varios inversores, pero el inversor tiene un solo perfil.
+### Atributos
 Son atributos de Perfil Inversor:
 #### id_inversor: int()
 #### tipo_inversor: str()
 ## Billetera: 
 Contiene la cantidad de dinero en pesos argentinos que el inversor posee, la cantidad y el nombre de las acciones que posee, el total invertido, el PNL (Profit and Loss) y un número identificador de la misma.
+### Atributos
 Son atributos de Billetera:
 #### id_billetera: Int() 
 #### id_accion: Int()
 #### cantidad_accion : float()
 #### valor_promedio: float()
 #### nombre_accion: str()
-####cantidad_dinero: float()
+#### cantidad_dinero: float()
 #### total_invertido: float()
 #### ganancias: float()
 #### perdidas: float()
 #### id_operacion: int ()
 ## Operacion: 
 Es la clase que actúa como libro diario de transacciones, es intermediaria entre la Acción (que sale de una empresa) y la Billetera que es donde el inversor posee los fondos y la cantidad de acciones que tiene una vez que compra y vende las mismas.
+### Atributos
 Son atributos de Operacion:
 #### id_operacion: int()
 #### tipo_operacion: str()
@@ -71,6 +77,7 @@ Son atributos de Operacion:
 #### id_accion: Int()
 ## Accion: 
 Es el valor que se comercializa en el Mercado de Valores de Buenos aires y que el inversor compra y/o vende. Describe el nombre de la empresa y los valores de compra/venta de la misma. Tiene un precio de compra, otro de venta y las cantidades máximas de cada una para realizar operaciones.
+### Atributos
 Son atributos de Accion:
 #### - id_accion: int() 
 #### - nombre_empresa: str()
