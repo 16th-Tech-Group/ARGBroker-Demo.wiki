@@ -35,10 +35,8 @@ Los miembros del grupo tienen derecho a proteger su propiedad intelectual y pued
 
 ## Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, describir qué instrumento legal respalda a ARGBroker.
 
-La reutilización no autorizada de código para fines personales puede infringir los derechos de propiedad intelectual.
-En Argentina, el Código Penal aborda la violación de derechos de autor, pero no menciona específicamente la reutilización de código personal.
-En entornos de trabajo en grupo, es crucial establecer acuerdos claros sobre la propiedad y el uso del código para evitar conflictos, como mediante acuerdos de confidencialidad o contratos.
-Es fundamental respetar los derechos de autor y la propiedad intelectual en el desarrollo de software, asegurando que la reutilización de código sea ética y legal. 
+El documento legal que respalda e ARGBroker en situaciones que vulneren el derecho a propiedad del codigo a nivel internacional es el Convenio sobre Ciberdelincuencia de Budapest.
+Precisamente, en su articulo 10 habla de que cada país tipificara como delito interno las infracciones a la propiedad intelectual. Agregando en su capitulo tercero todo lo necesario para que exista cooperación internacional entre los países firmantes del convenio para penar estos delitos de indole multilateral.
 
 ## Si la base de datos es adulterada de manera externa, a nivel nacional, describir qué instrumento legal respalda a ARGBroker.
 
