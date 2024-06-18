@@ -35,8 +35,8 @@ Los miembros del grupo tienen derecho a proteger su propiedad intelectual y pued
 
 ## Si otro integrante del grupo reutiliza el código para fines personales a nivel internacional, describir qué instrumento legal respalda a ARGBroker.
 
-El documento legal que respalda e ARGBroker en situaciones que vulneren el derecho a propiedad del codigo a nivel internacional es el Convenio sobre Ciberdelincuencia de Budapest.
-Precisamente, en su articulo 10 habla de que cada país tipificara como delito interno las infracciones a la propiedad intelectual. Agregando en su capitulo tercero todo lo necesario para que exista cooperación internacional entre los países firmantes del convenio para penar estos delitos de indole multilateral.
+El documento legal que respalda e ARGBroker en situaciones que vulneren el derecho a propiedad del código a nivel internacional es el Convenio sobre Ciberdelincuencia de Budapest.
+Precisamente, en su articulo 10 habla de que cada país tipificara como delito interno las infracciones a la propiedad intelectual. Agregando en su capitulo tercero todo lo necesario para que exista cooperación internacional entre los países firmantes del convenio para penar estos delitos de índole multilateral.
 
 ## Si la base de datos es adulterada de manera externa, a nivel nacional, describir qué instrumento legal respalda a ARGBroker.
 
