@@ -46,7 +46,7 @@ Si un tercero fuera del grupo de trabajo eliminara o modificara, sin autorizaci�
 
 ## Si los datos de la base de datos son adulterados de manera externa, a nivel internacional, describir qué instrumento legal respalda a ARG Broker.
 
-El instrumento legal que respalda a ARG Broker de manera internacional es: El Artículo 4 - Ataques a la integridad de los datos del convenio internacional de Ciber seguridad.
+El instrumento legal que respalda a ARG Broker de manera internacional es el convenio de Budapest que dictamina: El Artículo 4 - Ataques a la integridad de los datos del convenio internacional de Ciber seguridad.
 1.Cada parte adoptará las medidas legítimas y de otro tipo que resulten necesarias para tipificar como delito en su derecho interno todo acto deliberado e ilegítimo que dañe, borre, deteriore, altere o suprima datos informáticos
 
 ## Cuando los programadores de ARGBroker incurren en una negligencia, a que instrumento legal se acude y quien.
